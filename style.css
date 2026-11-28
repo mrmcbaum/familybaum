@@ -514,3 +514,5 @@ dialog.ethdlg::backdrop{background:rgba(20,40,28,.45)}
 .amp-f,.famp{font-family:"FB Amp",Fraunces,Georgia,serif!important;font-weight:600!important;font-style:normal!important;font-variation-settings:"opsz" 144;color:#1d4a2c}
 .mast .tag .amp-f{color:inherit;font-size:1.15em;line-height:1}
 .cp figcaption .amp{font-family:"FB Amp",Fraunces,Georgia,serif!important;font-style:normal!important;font-weight:600!important;color:#1d4a2c!important}
+#help h2,#help .lead,#help .card{text-align:center}#help .lead{margin-left:auto;margin-right:auto}
+#help .card h3{font-size:clamp(20px,2vw,24px)}
