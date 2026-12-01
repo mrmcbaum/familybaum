@@ -516,13 +516,10 @@ dialog.ethdlg::backdrop{background:rgba(20,40,28,.45)}
 .cp figcaption .amp{font-family:"FB Amp",Fraunces,Georgia,serif!important;font-style:normal!important;font-weight:600!important;color:#1d4a2c!important}
 #help h2,#help .lead,#help .card{text-align:center}#help .lead{margin-left:auto;margin-right:auto}
 #help .card h3{font-size:clamp(20px,2vw,24px)}
-/* Plain-words intro for older relatives (Nov 29, 2026) */
-.intro .introtext{font-size:19px;line-height:1.6;max-width:720px;margin:0 auto 20px}
-.intro .introtext.small{font-size:17px;color:var(--mute);margin-top:18px;margin-bottom:0}
-.intro .introsub{font-size:22px;margin:26px 0 14px}
-.intro ol.easy{list-style:none;padding:0;margin:0 auto;max-width:980px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.home .band .intro ol.easy li,.intro ol.easy li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;font-size:18px;line-height:1.55;text-align:center}
-.intro ol.easy b{display:block;font-size:19px;margin-bottom:4px}
-.intro ol.easy .num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin:0 auto 10px;border-radius:50%;background:#2f6b3a;color:#fff;font-weight:700;font-size:20px}
-.intro ol.easy a{color:#2f6b3a;font-weight:600;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
-@media(max-width:900px){.intro ol.easy{grid-template-columns:minmax(0,1fr)}}
+
+/* Family links in the top banner (1 Dec 2026) */
+.mast .flinks{margin-left:auto;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;font-size:13px;letter-spacing:.06em}
+.mast .flinks .fl-h{color:#e6efe6;opacity:.8;text-transform:uppercase;letter-spacing:.08em}
+.mast .flinks a{color:var(--sprout,#f2c14e);text-decoration:none;font-weight:600}
+.mast .flinks a:hover,.mast .flinks a:focus-visible{text-decoration:underline;outline:none}
+@media (max-width:640px){.mast .flinks{margin-left:0;width:100%}}
